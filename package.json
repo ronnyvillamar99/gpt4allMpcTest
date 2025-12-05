@@ -1,0 +1,16 @@
+{
+  "name": "gpt4allmpctest",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Ronny Villamar",
+  "license": "ISC",
+  "description": "Test de soporte MCP para GPT4All",
+  "dependencies": {
+    "express": "^5.2.1",
+    "node-fetch": "^3.3.2"
+  }
+}
